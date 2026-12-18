@@ -77,6 +77,8 @@ Themes, personalization options, and UI improvements.
 
 Additional tools and smarter features for richer interactions.
 
+## Feel free to report any bugs.
+
 ---
 
 ## 📌 Project Goal
